@@ -1,8 +1,11 @@
 # dolfin-hpc-codes
 
+> **Official demo collection for [dolfin-forge/dolfin-hpc](https://github.com/dolfin-forge/dolfin-hpc).**  
+> Originally authored by Ashish Bhole. Maintained by the dolfin-forge organisation.
+
 ## Introduction
 FEM codes written in c++ using dolfin-hpc-0.9.5:
-https://bitbucket.org/adaptivesimulations/dolfin-hpc/src/master/
+https://github.com/dolfin-forge/dolfin-hpc
 dolfin-hpc is developed on the top of dolfin code from legacy FEniCs project.
 
 Some demos can be found in the 'demo' directory of dolfin-hpc-0.9.5.
