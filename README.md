@@ -10,6 +10,11 @@ dolfin-hpc is developed on the top of dolfin code from legacy FEniCs project.
 
 Some demos can be found in the 'demo' directory of dolfin-hpc-0.9.5.
 
+## Contributors
+
+- **Ashish Bhole** — teaching demos (main branch): poisson, elasticity, euler, heat equation, wave equation, advection-diffusion, burger, kpp, projection, subdomain, mesh handling, piezoelectric materials
+- **Joel Kronborg** — research codes (branches `euler-3d`, `navier-stokes-3d`): 3D Euler equations and 3D Navier-Stokes solvers developed for turbulence research at KTH
+
 ## Steps to setup and run demo programs:
 
 1) Create a form file, for example, form.ufl.
