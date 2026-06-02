@@ -12,8 +12,8 @@ Some demos can be found in the 'demo' directory of dolfin-hpc-0.9.5.
 
 ## Contributors
 
-- **Ashish Bhole** — teaching demos (main branch): poisson, elasticity, euler, heat equation, wave equation, advection-diffusion, burger, kpp, projection, subdomain, mesh handling, piezoelectric materials
-- **Joel Kronborg** — research codes (branches `euler-3d`, `navier-stokes-3d`): 3D Euler equations and 3D Navier-Stokes solvers developed for turbulence research at KTH
+- **Ashish Bhole** — teaching demos (`main` branch): poisson, elasticity, euler, heat equation, wave equation, advection-diffusion, burger, kpp, projection, subdomain, mesh handling, piezoelectric materials
+- **Joel Kronborg** — research codes (`euler-3d` and `navier-stokes-3d` branches): 3D Euler equations and 3D Navier-Stokes solvers developed for turbulence research at KTH Royal Institute of Technology
 
 ## Steps to setup and run demo programs:
 
